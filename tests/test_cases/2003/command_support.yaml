@@ -1,2 +1,14 @@
 model_year: 2003
 supported_commands_by_ecu: {}
+unsupported_commands_by_ecu:
+  "DA0E":
+  - DA0E.0E.222322:CIVIC_RAW_0E_2322
+  "DA10":
+  - DA10.10.22E813:CIVIC_RAW_10_E813
+  - DA10.10.22E816:CIVIC_RAW_10_E816
+  "DA30":
+  - DA30.30.223004:CIVIC_RAW_30_3004
+  "DA53":
+  - DA53.53.228005:CIVIC_RAW_53_8005
+  "DA60":
+  - DA60.60.2270A1:CIVIC_RAW_60_70A1
