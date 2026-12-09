@@ -1191,7 +1191,8 @@
   ]},
 { "hdr": "DA60", "rax": "60", "cmd": {"22": "702A"}, "freq": 30, "dbgfilter": { "to": 2015, "years": [2021], "from": 2027 },
   "signals": [
-    {"id": "CIVIC_RAW_60_702A", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 60 22 702A", "description": "Captured to learn this reply's layout. Its listed contents: Real fuel consumption to this fuel supply from the last fuel supply; Residual quantity of the fuel validated in the distance calculation which can be flown; RANGE upper indicated value; Fuel economy figures used for the distance calculation which can be flown; The actual fuel economy."}
+    {"id": "CIVIC_RAW_60_702A", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 60 22 702A", "description": "Captured to learn this reply's layout. Its listed contents: Real fuel consumption to this fuel supply from the last fuel supply; Residual quantity of the fuel validated in the distance calculation which can be flown; RANGE upper indicated value; Fuel economy figures used for the distance calculation which can be flown; The actual fuel economy."},
+    {"id": "CIVIC_RANGE", "path": "Fuel", "fmt": {"bix": 112, "len": 16, "max": 1000, "unit": "miles" }, "name": "Range", "description": "Distance to empty as the cluster shows it. Matched the dash (184 mi) on a 2023 Civic sedan."}
   ]},
 { "hdr": "DA60", "rax": "60", "cmd": {"22": "702B"}, "freq": 30, "dbgfilter": { "to": 2015, "years": [2021], "from": 2027 },
   "signals": [
