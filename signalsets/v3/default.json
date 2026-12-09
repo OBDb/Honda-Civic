@@ -1221,15 +1221,15 @@
   "signals": [
     {"id": "CIVIC_RAW_60_7090", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 60 22 7090", "description": "Captured to learn this reply's layout. Its listed contents: ODO value during Engine ON; odo value; ODO value readout status."}
   ]},
-{ "hdr": "DA60", "rax": "60", "cmd": {"22": "70A0"}, "freq": 60, "dbgfilter": { "to": 2015, "from": 2018 },
+{ "hdr": "DA60", "rax": "60", "cmd": {"22": "70A0"}, "freq": 60, "filter": { "to": 2021, "from": 2027 }, "dbgfilter": { "to": 2015, "from": 2018 },
   "signals": [
     {"id": "CIVIC_RAW_60_70A0", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 60 22 70A0", "description": "Captured to learn this reply's layout. Its listed contents: Item 0 exchange times; Item 0 distance when reset; Item 1 exchange times; Item 1 distance when reset; Item 2 exchange times; Item 2 distance when reset; Item 3 exchange times; Item 3 distance when reset; Item 4 exchange times; Item 4 distance when reset; Item 5 exchange times; Item 5 distance when reset; Item 6 exchange times; Item 6 distance when reset; Item 7 exchange times; ...."}
   ]},
-{ "hdr": "DA60", "rax": "60", "cmd": {"22": "70A1"}, "freq": 60, "dbgfilter": { "to": 2015, "from": 2018 },
+{ "hdr": "DA60", "rax": "60", "cmd": {"22": "70A1"}, "freq": 60, "filter": { "to": 2021, "from": 2027 }, "dbgfilter": { "to": 2015, "from": 2018 },
   "signals": [
     {"id": "CIVIC_RAW_60_70A1", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 60 22 70A1", "description": "Captured to learn this reply's layout. Its listed contents: Remaining days calculation; estimated annual traveled distance; estimated annual traveled distance with Engine ON; Item 0 time when reset; Item 1 time when reset; Item 2 time when reset; Item 3 time when reset; Item 4 time when reset; Item 5 time when reset; Item 6 time when reset; Item 7 time when reset; Item 8 time when reset; Item 9 time when reset; Item A reset status flag; ...."}
   ]},
-{ "hdr": "DA60", "rax": "60", "cmd": {"22": "70A4"}, "freq": 60, "dbgfilter": { "to": 2015, "from": 2018 },
+{ "hdr": "DA60", "rax": "60", "cmd": {"22": "70A4"}, "freq": 60, "filter": { "to": 2021, "from": 2027 }, "dbgfilter": { "to": 2015, "from": 2018 },
   "signals": [
     {"id": "CIVIC_RAW_60_70A4", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 60 22 70A4", "description": "Captured to learn this reply's layout. Its listed contents: MAINTE REQ'D Distance when reset; Oil maintenance for kei turbo car distance when reset."}
   ]},
