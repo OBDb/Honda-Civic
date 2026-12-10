@@ -19,6 +19,9 @@ test_cases:
     TP_R: 3.52941
   response: 18DAF11003414509
 - expected_values:
+    TP_R: 4.31373
+  response: 18DAF1100341450B
+- expected_values:
     TP_R: 7.05882
   response: 18DAF11003414512
 - expected_values:
