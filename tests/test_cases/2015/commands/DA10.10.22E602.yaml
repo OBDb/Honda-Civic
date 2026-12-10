@@ -2,7 +2,7 @@ command_id: DA10.10.22E602
 test_cases:
 - expected_values:
     CIVIC_RAW_10_E602: 12
-  response: 18DAF1100662E6020C5000
+  response: 18DAF1100662E6020C3400
 - expected_values:
     CIVIC_RAW_10_E602: 15
   response: 18DAF1100662E6020FFE00
