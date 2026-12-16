@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     CIVIC_RAW_10_E600: 56
   response: 18DAF1100562E6003818
+- expected_values:
+    CIVIC_RAW_10_E600: 56
+  response: 18DAF1100562E60038FB

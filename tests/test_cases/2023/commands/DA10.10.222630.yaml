@@ -1,5 +1,8 @@
 command_id: DA10.10.222630
 test_cases:
 - expected_values:
+    CIVIC_RAW_10_2630: 2
+  response: 18DAF11006622630021900
+- expected_values:
     CIVIC_RAW_10_2630: 193
   response: 18DAF11006622630C10400
