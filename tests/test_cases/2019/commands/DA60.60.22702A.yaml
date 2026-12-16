@@ -1,6 +1,7 @@
 command_id: DA60.60.22702A
 test_cases:
 - expected_values:
+    CIVIC_RANGE: 350
     CIVIC_RAW_60_702A: 63
   response: |-
     18DAF160103962702A3FC000
@@ -13,6 +14,7 @@ test_cases:
     18DAF1602700000000000000
     18DAF1602800005555555555
 - expected_values:
+    CIVIC_RANGE: 351
     CIVIC_RAW_60_702A: 63
   response: |-
     18DAF160103962702A3FC000
@@ -25,6 +27,7 @@ test_cases:
     18DAF1602700000000000000
     18DAF1602800005555555555
 - expected_values:
+    CIVIC_RANGE: 330
     CIVIC_RAW_60_702A: 63
   response: |-
     18DAF160103962702A3FC000
@@ -37,6 +40,7 @@ test_cases:
     18DAF1602700000000000000
     18DAF1602800005555555555
 - expected_values:
+    CIVIC_RANGE: 344
     CIVIC_RAW_60_702A: 63
   response: |-
     18DAF160103962702A3FC000
