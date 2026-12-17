@@ -1,6 +1,8 @@
 model_year: 2003
 supported_commands_by_ecu: {}
 unsupported_commands_by_ecu:
+  "686A":
+  - 686A.010D|p=9141-2:VSS
   "DA0E":
   - DA0E.0E.222301:CIVIC_RAW_0E_2301
   - DA0E.0E.222322:CIVIC_RAW_0E_2322
