@@ -6,3 +6,23 @@ test_cases:
 - expected_values:
     IAT: 71
   response: 18DAF11003410F6F
+- expected_values:
+    IAT: 0
+  response: |-
+    18DAF11103410F28
+    18DAF11D03410F28
+- expected_values:
+    IAT: 9
+  response: |-
+    18DAF11103410F31
+    18DAF11D03410F31
+- expected_values:
+    IAT: 20
+  response: |-
+    18DAF11103410F3C
+    18DAF11D03410F3C
+- expected_values:
+    IAT: 0
+  response: |-
+    18DAF11D03410F28
+    18DAF11103410F28
