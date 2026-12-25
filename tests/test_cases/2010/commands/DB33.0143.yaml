@@ -1064,9 +1064,6 @@ test_cases:
     > DA1D.1D.222663|f=-2011
     CAN ERROR
 - expected_values:
-    LOAD_ABS: 20.39216
-  response: 18DAF1110441430034
-- expected_values:
     LOAD_ABS: 56.07843
   response: |-
     18DAF1110441430034555555
@@ -1200,3 +1197,6 @@ test_cases:
     18DAF11103410D0055555555
     > DA0E.0E.222613
     CAN ERROR
+- expected_values:
+    LOAD_ABS: 52.54902
+  response: 18DAF1110441430086

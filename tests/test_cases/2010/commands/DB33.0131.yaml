@@ -38,6 +38,11 @@ test_cases:
     18DAF11D0441310050555555
     18DAF11D0441310050555555
 - expected_values:
+    CLR_DIST: 198
+  response: |-
+    18DAF11104413100C6
+    18DAF11D04413100C6
+- expected_values:
     CLR_DIST: 303
   response: |-
     18DAF111044131012F555555
@@ -66,16 +71,6 @@ test_cases:
     18DAF1110441310200555555
     18DAF1110441310200555555
     18DAF1110441310200555555
-- expected_values:
-    CLR_DIST: 597
-  response: |-
-    18DAF1110441310255
-    18DAF11D0441310255
-- expected_values:
-    CLR_DIST: 704
-  response: |-
-    18DAF11104413102C0
-    18DAF11D04413102C0
 - expected_values:
     CLR_DIST: 762
   response: |-
@@ -1303,6 +1298,11 @@ test_cases:
     18DAF11D0441310005555555
     18DAF1110441310005555555
 - expected_values:
+    CLR_DIST: 198
+  response: |-
+    18DAF11D04413100C6
+    18DAF11104413100C6
+- expected_values:
     CLR_DIST: 420
   response: |-
     18DAF11D04413101A4555555
@@ -1315,11 +1315,6 @@ test_cases:
     18DAF111044131021D555555
     18DAF111044131021D555555
     18DAF111044131021D555555
-- expected_values:
-    CLR_DIST: 597
-  response: |-
-    18DAF11D0441310255
-    18DAF1110441310255
 - expected_values:
     CLR_DIST: 719
   response: |-
