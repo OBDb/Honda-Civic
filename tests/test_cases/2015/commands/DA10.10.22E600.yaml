@@ -1,6 +1,12 @@
 command_id: DA10.10.22E600
 test_cases:
 - expected_values:
+    CIVIC_RAW_10_E600: 56
+  response: 18DAF1100562E60038B8
+- expected_values:
+    CIVIC_RAW_10_E600: 56
+  response: 18DAF1100562E60038CC
+- expected_values:
     CIVIC_RAW_10_E600: 57
   response: 18DAF1100562E6003908
 - expected_values:
