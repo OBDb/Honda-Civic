@@ -1,7 +1,42 @@
 command_id: DB33.010F
 test_cases:
 - expected_values:
+    IAT: 24
+  response: |-
+    18DAF11103410F40
+    18DAF11D03410F40
+- expected_values:
+    IAT: 25
+  response: |-
+    18DAF11103410F41
+    18DAF11D03410F41
+- expected_values:
+    IAT: 26
+  response: |-
+    18DAF11103410F42
+    18DAF11D03410F42
+- expected_values:
+    IAT: 27
+  response: |-
+    18DAF11103410F43
+    18DAF11D03410F43
+- expected_values:
+    IAT: 31
+  response: |-
+    18DAF11103410F47
+    18DAF11D03410F47
+- expected_values:
     IAT: 35
   response: |-
     18DAF11103410F4B
     18DAF11D03410F4B
+- expected_values:
+    IAT: 24
+  response: |-
+    18DAF11D03410F40
+    18DAF11103410F40
+- expected_values:
+    IAT: 30
+  response: |-
+    18DAF11D03410F46
+    18DAF11103410F46
