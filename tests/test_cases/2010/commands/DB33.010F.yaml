@@ -11,5 +11,10 @@ test_cases:
     18DAF11103410F48
     18DAF11D03410F48
 - expected_values:
+    IAT: 37
+  response: |-
+    18DAF11103410F4D
+    18DAF11D03410F4D
+- expected_values:
     IAT: 49
   response: 18DAF11D03410F5955555555
