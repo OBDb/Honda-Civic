@@ -6,25 +6,20 @@ test_cases:
     18DAF11103410F3D
     18DAF11D03410F3D
 - expected_values:
-    IAT: 23
+    IAT: 56
   response: |-
-    18DAF11103410F3F
-    18DAF11D03410F3F
+    18DAF11103410F60
+    18DAF11D03410F60
 - expected_values:
-    IAT: 30
+    IAT: 62
   response: |-
-    18DAF11103410F46
-    18DAF11D03410F46
-- expected_values:
-    IAT: 32
-  response: |-
-    18DAF11103410F48
-    18DAF11D03410F48
-- expected_values:
-    IAT: 37
-  response: |-
-    18DAF11103410F4D
-    18DAF11D03410F4D
+    18DAF11103410F66
+    18DAF11D03410F66
 - expected_values:
     IAT: 49
   response: 18DAF11D03410F5955555555
+- expected_values:
+    IAT: 50
+  response: |-
+    18DAF11D03410F5A
+    18DAF11103410F5A
